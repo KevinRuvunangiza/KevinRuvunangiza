@@ -6,7 +6,7 @@ websites through [Monolith Studio](https://monolith-studio.netlify.app/).
 
 I'm looking for a software development internship or junior frontend / full-stack role.
 
-## 🌟 Current Projects
+## Current Projects
 
 - **[Cheat Here](https://cheathere.com)**: a web app for students, built with React,
   Vite and Supabase, with Google OAuth sign-in and PostHog analytics.
@@ -14,7 +14,7 @@ I'm looking for a software development internship or junior frontend / full-stac
   French/English landing page with a waitlist, and I'm gathering interest before
   building the full product. [Landing page](https://mosa1a.netlify.app/)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend:** React, JavaScript, HTML5, CSS3, TailwindCSS
 - **Backend / Data:** Supabase, SQL (PostgreSQL), REST APIs, Node.js, Express
@@ -22,6 +22,6 @@ I'm looking for a software development internship or junior frontend / full-stac
 - **Tools:** Git & GitHub, Vite, Netlify
 - **Currently learning:** C# and .NET (degree coursework)
 
-## 📫 Contact
+## Contact
 
 ruvunangizakev@gmail.com
